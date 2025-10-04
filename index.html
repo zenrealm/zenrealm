@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZenRealm</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0c0a18">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --background: #fdfaf5; /* Ethereal Light: Parchment */
+        --text-primary: #3a322a; /* Ethereal Light: Deep Brown */
+        --text-secondary: #6e6053; /* Ethereal Light: Muted Brown */
+        --accent-gold: #c7923e; /* Ethereal Light: Antique Gold */
+        --accent-gold-light: #e6b970;
+        --card-bg: #ffffff;
+        --card-border: #e0d8ce;
+        --header-bg: rgba(253, 250, 245, 0.7); /* Parchment with blur */
+        --footer-bg: #f5efe6;
+        --footer-border: #e0d8ce;
+      }
+      html.dark {
+        --background: #0c0a18; /* Cosmic Dark: Deep Indigo */
+        --text-primary: #e0e0e0; /* Cosmic Dark: Light Gray */
+        --text-secondary: #a0a0a0; /* Cosmic Dark: Medium Gray */
+        --accent-gold: #f5c56c; /* Cosmic Dark: Bright Gold */
+        --accent-gold-light: #ffdf9e;
+        --card-bg: rgba(0, 0, 0, 0.2);
+        --card-border: rgba(107, 114, 128, 0.5); /* gray-700/50 */
+        --header-bg: rgba(0, 0, 0, 0.3);
+        --footer-bg: rgba(0, 0, 0, 0.3);
+        --footer-border: rgba(55, 65, 81, 0.5); /* gray-800/50 */
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--background);
+        color: var(--text-primary);
+        transition: background-color 0.5s ease, color 0.5s ease;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.3",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.22.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            })
+            .catch(err => {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

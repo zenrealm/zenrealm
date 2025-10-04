@@ -1,0 +1,23 @@
+{
+  "name": "ZenRealm",
+  "short_name": "ZenRealm",
+  "description": "A spiritual knowledge hub designed to be a deep, immersive, and fluid aesthetic experience.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0c0a18",
+  "theme_color": "#0c0a18",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/zenrealm-icon-192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/zenrealm-icon-512/512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
